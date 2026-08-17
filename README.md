@@ -1,5 +1,13 @@
 # BPMN
 
+## ОКФ-хранилище
+
+[Open Knowledge Format](okf/format/what-is-okf.md) (OKF) — открытый формат Google Cloud: знание хранится как каталог Markdown-файлов с YAML-frontmatter. Это не отдельный сервис, а папка в репозитории.
+
+Как выглядит хранилище и зачем оно нужно: [`okf/format/how-it-looks.md`](okf/format/how-it-looks.md).
+
+Карта концептов L1-архитектуры: [`okf/index.md`](okf/index.md).
+
 ## L1. Архитектура модуля телемедицинских консультаций для МИС
 
 Файлы схем:
